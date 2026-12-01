@@ -1,34 +1,41 @@
-👋 Hi, I'm Girija P!
+# Hi, I'm Girija P! 👋
 
-🎓 Postgraduate Student | Aspiring Data Scientist
+### M.Sc. Data Science Student | Aspiring Data Analyst & Software Developer
 
-I'm passionate about Data Science, Data Analytics, and Machine Learning. I enjoy exploring data, discovering meaningful insights, and solving real-world problems using programming and statistical techniques.
+I'm a postgraduate student passionate about using technology and data to solve real-world problems. I enjoy building practical projects, exploring data, and continuously improving my programming and analytical skills.
 
-💻 Technical Interests
+- 🎓 Pursuing M.Sc. Data Science at SASTRA Deemed University
+- 📊 Interested in Data Analytics, Data Science and Machine Learning
+- 💻 Exploring Python, Java, C++, SQL and Backend Development
+- 🔭 Currently building data analytics and software development projects
+- 🌱 Continuously learning DSA, data visualization and machine learning
 
-- Python & SQL
-- Data Analysis (Pandas, NumPy)
-- Data Visualization
-- Statistics & Mathematics
-- Machine Learning
-- Data Mining
+### 🛠️ Technical Skills
 
-🌱 Currently Learning
+**Programming:** Python, Java, C++
 
-- Exploratory Data Analysis (EDA)
-- Machine Learning Algorithms
-- Statistical Analysis
-- Data Preprocessing & Visualization
+**Data Analytics:** Pandas, NumPy, Matplotlib, Seaborn
 
-🚀 What I'm Working Towards
+**Database:** MySQL, SQL
 
-- Building real-world Data Science projects
-- Strengthening analytical and problem-solving skills
-- Learning machine learning techniques
-- Transforming raw data into meaningful insights
+**Development:** HTML, CSS, JavaScript, Flask, Node.js, REST APIs
 
-🎯 Career Goal
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
 
-To become a skilled Data Scientist and use data-driven approaches to solve real-world challenges.
+### 🚀 Featured Projects
 
-✨ Turning data into insights, and insights into impact!
+| Project | Description | Technologies |
+|---|---|---|
+| [FoodPulse](https://github.com/girija192005/FoodPulse) | Restaurant data analytics with 12 visualizations and FairMatch ranking | Python, Pandas, Seaborn |
+| [Smart Logistics](https://github.com/girija192005/smart-logistics-system) | Delivery route optimization using Dijkstra's algorithm | Python, DSA |
+| [Product Inventory API](https://github.com/girija192005/product-inventory-api) | Inventory management REST API | Flask, SQLAlchemy |
+| [Flask Task Manager](https://github.com/girija192005/flask-task-manager) | Task management application with authentication | Flask, SQLite |
+
+### 🌐 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/girija-p/)
+- 💻 [GitHub](https://github.com/girija192005)
+
+---
+
+⭐ *Learning, building, and growing one project at a time.*
